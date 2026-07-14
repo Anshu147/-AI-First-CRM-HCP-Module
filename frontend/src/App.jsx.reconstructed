@@ -1,0 +1,9 @@
+        </div>
+        {/* Global Stats */}
+        <div className="header-metrics">
+          <div className="metric-pill">
+            <ShieldCheck size={16} color="var(--success-emerald)" />
+            <span>Compliance Rating: <strong>{complianceScore}%</strong></span>
+          </div>
+          <div className="metric-pill">
+            <ClipboardList size={16} color="var(--primary-teal)" />
